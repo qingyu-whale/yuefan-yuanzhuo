@@ -2,7 +2,7 @@
 
 选一家大家都方便的店，算好每个人几点出发
 
-打开就能用：https://yuefan-yuanzhuo.pages.dev/
+打开就能用：https://yuanzhuo.whaleqy.top/
 
 个人原型，不商用。填的人名和出发地只存在自己的浏览器里，不会上传。出发前请再确认营业时间。
 
